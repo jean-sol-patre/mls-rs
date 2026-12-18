@@ -28,6 +28,20 @@ mls-rs/src/group/ciphertext_processor.rs
       "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 185,
+    "ai_accepted": 185,
+    "git_diff_deleted_lines": 36,
+    "git_diff_added_lines": 185,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 185,
+        "ai_accepted": 185
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -72,6 +86,12 @@ mls-rs/src/group/ciphertext_processor.rs
         "cache_read_input_tokens": 1442173
       }
     }
+  },
+  "activity": {
+    "added_sloc": 215,
+    "deleted_sloc": 77,
+    "checkpoints": 7,
+    "span_seconds": 1416
   },
   "proton_build": "1.7.6-proton.8"
 }
