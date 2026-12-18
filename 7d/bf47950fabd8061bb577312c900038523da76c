@@ -1,0 +1,113 @@
+mls-rs/src/group/mls_rules.rs
+  s_d142ac89879e61::t_5980b486c53f11 28,30,217-225,227-229,275-278,286,293-304,339-347,388-391
+  s_d142ac89879e61::t_c7a850a25abc5e 29,226
+mls-rs/src/group/mod.rs
+  s_d142ac89879e61::t_2b25b4198b37b3 1463,1467,1491,1998-1999,2008
+mls-rs/src/group/secret_tree.rs
+  s_d142ac89879e61::t_b98e7ae02fa265 167,172,177,329,531,546,852-854,856
+  s_d142ac89879e61::t_29a6e19bd6f9ea 337,845-847,899-904,909-913,923-928,947-953,967-971,1104-1106,1133-1135,1417-1423,1429-1435
+  s_d142ac89879e61::t_a0f54ea3c85954 724,855,898,907,922,933,974,1089,1097,1111,1127,1142,1309,1336,1352
+  s_d142ac89879e61::t_900c23139c970c 1052-1079
+  s_d142ac89879e61::t_8aba4391359653 1051
+  s_d142ac89879e61::t_f05ea4e4b3a220 558,567-570,983-1048
+  s_d142ac89879e61::t_1c8aae983e1443 561-566
+  s_d142ac89879e61::t_b1ef81084149a3 559-560
+  s_d142ac89879e61::t_28b17449e2f091 1049-1050
+mls-rs/src/group/ciphertext_processor.rs
+  s_d142ac89879e61::t_2b25b4198b37b3 88,95-101,205,223-228
+  s_d142ac89879e61::t_29a6e19bd6f9ea 306,366-369,459-461,485-487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7dbf47950fabd8061bb577312c900038523da76c",
+  "prompts": {},
+  "sessions": {
+    "s_d142ac89879e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "779f4c33-bdfa-4952-8333-b4315f1b1bae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 185,
+    "ai_accepted": 185,
+    "git_diff_deleted_lines": 36,
+    "git_diff_added_lines": 185,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 185,
+        "ai_accepted": 185
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 96,
+        "output_tokens": 34201,
+        "cache_creation_input_tokens": 160915,
+        "cache_read_input_tokens": 3386204
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 96,
+          "output_tokens": 34201,
+          "cache_creation_input_tokens": 160915,
+          "cache_read_input_tokens": 3386204
+        }
+      },
+      "tool_uses": {
+        "bash": 35,
+        "edit": 3,
+        "read": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 3069,
+        "cache_creation_input_tokens": 30135,
+        "cache_read_input_tokens": 248004
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 12,
+          "output_tokens": 3069,
+          "cache_creation_input_tokens": 30135,
+          "cache_read_input_tokens": 248004
+        }
+      }
+    },
+    "by_prompt": {
+      "s_d142ac89879e61": {
+        "input_tokens": 96,
+        "output_tokens": 34201,
+        "cache_creation_input_tokens": 160915,
+        "cache_read_input_tokens": 3386204
+      }
+    },
+    "origins": [
+      "24740ed76976c02bf1242b0144e195126a39ee7c",
+      "b65ba351fb7814192cc42c1de56c88a74396492e"
+    ]
+  },
+  "churn": {
+    "total": 2,
+    "by_tool_model": {
+      "claude::claude-opus-5-5": 2
+    }
+  },
+  "activity": {
+    "added_sloc": 294,
+    "deleted_sloc": 93,
+    "checkpoints": 12,
+    "span_seconds": 6176
+  },
+  "proton_build": "1.7.6-proton.8"
+}
