@@ -1,0 +1,15 @@
+mls-rs/Cargo.toml
+  h_08516f15d1b646 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b304b50e2383a61006e470e4a2cada24c88ea1ba",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
