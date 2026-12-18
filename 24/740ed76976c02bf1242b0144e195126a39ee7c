@@ -1,0 +1,77 @@
+mls-rs/src/group/mls_rules.rs
+  s_d142ac89879e61::t_5980b486c53f11 28,30,217-225,227-229,275-278,286,293-304,339-347,388-391
+  s_d142ac89879e61::t_c7a850a25abc5e 29,226
+mls-rs/src/group/mod.rs
+  s_d142ac89879e61::t_2b25b4198b37b3 1463,1467,1491,1998-1999,2008
+mls-rs/src/group/secret_tree.rs
+  s_d142ac89879e61::t_b98e7ae02fa265 167,172,177,329,531,547,843-845,847
+  s_d142ac89879e61::t_29a6e19bd6f9ea 337,836-838,890-895,900-904,914-919,938-944,958-962,1027-1029,1056-1058,1340-1346,1352-1358
+  s_d142ac89879e61::t_a0f54ea3c85954 715,846,889,898,913,924,965,1012,1020,1034,1050,1065,1232,1259,1275
+  s_d142ac89879e61::t_900c23139c970c 975-1002
+  s_d142ac89879e61::t_8aba4391359653 974
+mls-rs/src/group/ciphertext_processor.rs
+  s_d142ac89879e61::t_2b25b4198b37b3 88,95-101,205,223-228
+  s_d142ac89879e61::t_29a6e19bd6f9ea 306,366-369,459-461,485-487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24740ed76976c02bf1242b0144e195126a39ee7c",
+  "prompts": {},
+  "sessions": {
+    "s_d142ac89879e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "779f4c33-bdfa-4952-8333-b4315f1b1bae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 48,
+        "output_tokens": 14620,
+        "cache_creation_input_tokens": 60678,
+        "cache_read_input_tokens": 1442173
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 48,
+          "output_tokens": 14620,
+          "cache_creation_input_tokens": 60678,
+          "cache_read_input_tokens": 1442173
+        }
+      },
+      "tool_uses": {
+        "bash": 21
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 3069,
+        "cache_creation_input_tokens": 30135,
+        "cache_read_input_tokens": 248004
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 12,
+          "output_tokens": 3069,
+          "cache_creation_input_tokens": 30135,
+          "cache_read_input_tokens": 248004
+        }
+      }
+    },
+    "by_prompt": {
+      "s_d142ac89879e61": {
+        "input_tokens": 48,
+        "output_tokens": 14620,
+        "cache_creation_input_tokens": 60678,
+        "cache_read_input_tokens": 1442173
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
