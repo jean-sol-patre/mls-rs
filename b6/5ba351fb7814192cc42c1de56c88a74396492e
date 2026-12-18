@@ -19,6 +19,20 @@ mls-rs/src/group/secret_tree.rs
       "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 1,
+    "ai_additions": 81,
+    "ai_accepted": 81,
+    "git_diff_deleted_lines": 5,
+    "git_diff_added_lines": 82,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 81,
+        "ai_accepted": 81
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -49,6 +63,18 @@ mls-rs/src/group/secret_tree.rs
         "cache_read_input_tokens": 1944031
       }
     }
+  },
+  "churn": {
+    "total": 2,
+    "by_tool_model": {
+      "claude::claude-opus-5-5": 2
+    }
+  },
+  "activity": {
+    "added_sloc": 79,
+    "deleted_sloc": 16,
+    "checkpoints": 5,
+    "span_seconds": 6176
   },
   "proton_build": "1.7.6-proton.8"
 }
