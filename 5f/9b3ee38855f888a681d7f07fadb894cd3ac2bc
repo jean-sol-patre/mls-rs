@@ -1,0 +1,15 @@
+mls-rs/src/group/secret_tree.rs
+  h_08516f15d1b646 1079-1118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5f9b3ee38855f888a681d7f07fadb894cd3ac2bc",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
