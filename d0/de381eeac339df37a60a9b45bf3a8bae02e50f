@@ -1,0 +1,46 @@
+mls-rs/src/group/secret_tree.rs
+  h_08516f15d1b646 558,562-566,568-571,1023-1078,1079-1118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0de381eeac339df37a60a9b45bf3a8bae02e50f",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 66,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 8,
+    "git_diff_added_lines": 66,
+    "tool_model_breakdown": {}
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 10,
+        "output_tokens": 1288,
+        "cache_creation_input_tokens": 1933,
+        "cache_read_input_tokens": 499744
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 10,
+          "output_tokens": 1288,
+          "cache_creation_input_tokens": 1933,
+          "cache_read_input_tokens": 499744
+        }
+      }
+    },
+    "origins": [
+      "1dc36d9d5db8e8ad8cebd137f16f5c4bf97b08c4",
+      "5f9b3ee38855f888a681d7f07fadb894cd3ac2bc"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
