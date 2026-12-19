@@ -11,6 +11,15 @@ mls-rs/src/group/secret_tree.rs
       "author": "jean-sol-patre <jeansolpatre@pm.me>"
     }
   },
+  "commit_stats": {
+    "human_additions": 66,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 8,
+    "git_diff_added_lines": 66,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
