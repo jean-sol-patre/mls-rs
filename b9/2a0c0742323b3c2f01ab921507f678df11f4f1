@@ -1,0 +1,50 @@
+mls-rs/src/group/mod.rs
+  s_d142ac89879e61::t_67c0a8ec3a7964 45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b92a0c0742323b3c2f01ab921507f678df11f4f1",
+  "prompts": {},
+  "sessions": {
+    "s_d142ac89879e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "779f4c33-bdfa-4952-8333-b4315f1b1bae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 20,
+        "output_tokens": 3746,
+        "cache_creation_input_tokens": 102999,
+        "cache_read_input_tokens": 1091276
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 20,
+          "output_tokens": 3746,
+          "cache_creation_input_tokens": 102999,
+          "cache_read_input_tokens": 1091276
+        }
+      },
+      "tool_uses": {
+        "bash": 11,
+        "edit": 1
+      }
+    },
+    "by_prompt": {
+      "s_d142ac89879e61": {
+        "input_tokens": 20,
+        "output_tokens": 3746,
+        "cache_creation_input_tokens": 102999,
+        "cache_read_input_tokens": 1091276
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
