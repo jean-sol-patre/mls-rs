@@ -1,0 +1,75 @@
+mls-rs/Cargo.toml
+  h_08516f15d1b646 3
+mls-rs/src/group/mod.rs
+  s_d142ac89879e61::t_67c0a8ec3a7964 45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ff5da23631eb7390a2990977f7945adb922b6151",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "sessions": {
+    "s_d142ac89879e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "779f4c33-bdfa-4952-8333-b4315f1b1bae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 1,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 1,
+    "tool_model_breakdown": {}
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 20,
+        "output_tokens": 3746,
+        "cache_creation_input_tokens": 102999,
+        "cache_read_input_tokens": 1091276
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 20,
+          "output_tokens": 3746,
+          "cache_creation_input_tokens": 102999,
+          "cache_read_input_tokens": 1091276
+        }
+      },
+      "tool_uses": {
+        "bash": 11,
+        "edit": 1
+      }
+    },
+    "by_prompt": {
+      "s_d142ac89879e61": {
+        "input_tokens": 20,
+        "output_tokens": 3746,
+        "cache_creation_input_tokens": 102999,
+        "cache_read_input_tokens": 1091276
+      }
+    },
+    "origins": [
+      "b304b50e2383a61006e470e4a2cada24c88ea1ba",
+      "b92a0c0742323b3c2f01ab921507f678df11f4f1"
+    ]
+  },
+  "activity": {
+    "added_sloc": 3,
+    "deleted_sloc": 1,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
