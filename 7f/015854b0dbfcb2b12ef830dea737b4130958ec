@@ -1,0 +1,33 @@
+mls-rs/src/group/state_repo.rs
+  h_08516f15d1b646 105-108,364-414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f015854b0dbfcb2b12ef830dea737b4130958ec",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 14,
+        "output_tokens": 2510,
+        "cache_creation_input_tokens": 113303,
+        "cache_read_input_tokens": 666759
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 14,
+          "output_tokens": 2510,
+          "cache_creation_input_tokens": 113303,
+          "cache_read_input_tokens": 666759
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
