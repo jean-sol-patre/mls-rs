@@ -1,0 +1,26 @@
+mls-rs-core/Cargo.toml
+  h_08516f15d1b646 38-39
+mls-rs-core/src/extension/list.rs
+  h_08516f15d1b646 41-47,53-58,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9fedfbb85d58badcbd293aadbfaebd794e2365b7",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 16,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 13,
+    "git_diff_added_lines": 16,
+    "tool_model_breakdown": {}
+  },
+  "proton_build": "1.7.6-proton.8"
+}
