@@ -1,0 +1,25 @@
+mls-rs/src/tree_kem/tree_validator.rs
+  h_08516f15d1b646 123-136,149-159,161-163,165,459-475
+  h_08516f15d1b646 137-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a6789de7281cc5ac2acf82dcf4ec59ff613dff24",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 58,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 26,
+    "git_diff_added_lines": 58,
+    "tool_model_breakdown": {}
+  },
+  "proton_build": "1.7.6-proton.8"
+}
