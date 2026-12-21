@@ -11,6 +11,15 @@ mls-rs/src/group/state_repo.rs
       "author": "jean-sol-patre <jeansolpatre@pm.me>"
     }
   },
+  "commit_stats": {
+    "human_additions": 55,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 55,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
