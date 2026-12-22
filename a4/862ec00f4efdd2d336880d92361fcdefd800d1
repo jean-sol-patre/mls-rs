@@ -1,0 +1,54 @@
+mls-rs/src/tree_kem/tree_validator.rs
+  h_08516f15d1b646 69-70,76-77,123-157,159-161,163,375-402,458-474
+  s_d142ac89879e61::t_ae61b08704c5f4 181-182
+mls-rs/src/tree_kem/tree_hash.rs
+  s_d142ac89879e61::t_ae61b08704c5f4 276,295-297,360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a4862ec00f4efdd2d336880d92361fcdefd800d1",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "sessions": {
+    "s_d142ac89879e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "779f4c33-bdfa-4952-8333-b4315f1b1bae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 88,
+    "unknown_additions": 0,
+    "ai_additions": 7,
+    "ai_accepted": 7,
+    "git_diff_deleted_lines": 30,
+    "git_diff_added_lines": 95,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 7,
+        "ai_accepted": 7
+      }
+    }
+  },
+  "token_usage": {
+    "origins": [
+      "802461ec6812d4c4f0c50a5752ffb6906fb6e3d4",
+      "a6789de7281cc5ac2acf82dcf4ec59ff613dff24"
+    ]
+  },
+  "activity": {
+    "added_sloc": 66,
+    "deleted_sloc": 62,
+    "checkpoints": 5,
+    "span_seconds": 1452
+  },
+  "proton_build": "1.7.6-proton.8"
+}
