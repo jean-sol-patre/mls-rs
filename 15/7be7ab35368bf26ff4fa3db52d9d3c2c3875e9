@@ -11,6 +11,15 @@ mls-rs-core/src/extension/list.rs
       "author": "jean-sol-patre <jeansolpatre@pm.me>"
     }
   },
+  "commit_stats": {
+    "human_additions": 7,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 15,
+    "git_diff_added_lines": 7,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
