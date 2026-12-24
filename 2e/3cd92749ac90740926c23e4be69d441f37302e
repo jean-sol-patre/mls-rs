@@ -1,0 +1,33 @@
+mls-rs/src/group/state_repo.rs
+  h_08516f15d1b646 235-236,257,259,593-649,651-655,657-661
+  h_08516f15d1b646 650,656
+mls-rs/src/group/state_repo_light.rs
+  h_08516f15d1b646 64-65,85-86,137-192,194-198,200-204
+  h_08516f15d1b646 84,193,199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2e3cd92749ac90740926c23e4be69d441f37302e",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 146,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 146,
+    "tool_model_breakdown": {}
+  },
+  "token_usage": {
+    "origins": [
+      "0d346b7e8973ad45d32b0905790e185c14e5b367"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
