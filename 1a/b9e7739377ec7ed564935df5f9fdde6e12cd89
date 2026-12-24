@@ -1,0 +1,28 @@
+mls-rs/src/group/state_repo.rs
+  h_08516f15d1b646 235-236
+  h_08516f15d1b646 257,259,593-658
+mls-rs/src/group/state_repo_light.rs
+  h_08516f15d1b646 64-65
+  h_08516f15d1b646 84-85,136-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1ab9e7739377ec7ed564935df5f9fdde6e12cd89",
+  "prompts": {},
+  "humans": {
+    "h_08516f15d1b646": {
+      "author": "jean-sol-patre <jeansolpatre@pm.me>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 139,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 139,
+    "tool_model_breakdown": {}
+  },
+  "proton_build": "1.7.6-proton.8"
+}
